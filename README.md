@@ -28,13 +28,13 @@ Git • GitHub • Canva • Microsoft 365
 
 ---
 💻 Top Languages
-HTML
-CSS
-JavaScript
-React
-Git
-GitHub
-VS Code
+📄 HTML
+🎨 CSS
+⚡ JavaScript
+⚛️ React
+🔀 Git
+🐙 GitHub
+🖥️ VS Code
 
 ## 📫 Connect With Me
 

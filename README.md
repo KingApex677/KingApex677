@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there 👋 I'm Fahim Shahriar Tanvir 💻 Building modern web applications | 🤖 Exploring AI | 🎓 HRM Graduate | 🌱 Always learning
 
-<!--
-**KingApex677/KingApex677** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Web Developer
+📚 BBA in Human Resource Management
+🌏 Based in Bangladesh
+🚀 Currently learning JavaScript, React & AI
+🎯 Goal: Build beautiful and useful web applications
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+HTML • CSS • JavaScript • React
+Git • GitHub • Canva • Microsoft 365
+
+---
+
+## 🚀 Current Projects
+
+- 🎂 Interactive Birthday Website
+- 🌐 Personal Portfolio
+- 🤖 AI-powered Web Projects
+- 🌐 Streaming Website For FIFA WORLD CUP 2026
+  
+## 📈 GitHub Stats
+
+(Add GitHub Readme Stats)
+
+---
+💻 Top Languages
+HTML
+CSS
+JavaScript
+React
+Git
+GitHub
+VS Code
+
+## 📫 Connect With Me
+
+LinkedIn: www.linkedin.com/in/fahim-shahariar-tanvir
+Portfolio 
+Email: fahimtanvir78@gmail.com

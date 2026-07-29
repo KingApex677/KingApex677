@@ -22,10 +22,6 @@ Git • GitHub • Canva • Microsoft 365
 - 🤖 AI-powered Web Projects
 - 🌐 Streaming Website For FIFA WORLD CUP 2026
   
-## 📈 GitHub Stats
-
-(Add GitHub Readme Stats)
-
 ---
 💻 Top Languages
 📄 HTML
@@ -39,5 +35,4 @@ Git • GitHub • Canva • Microsoft 365
 ## 📫 Connect With Me
 
 LinkedIn: www.linkedin.com/in/fahim-shahariar-tanvir
-Portfolio 
 Email: fahimtanvir78@gmail.com
